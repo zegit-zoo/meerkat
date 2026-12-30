@@ -192,6 +192,14 @@ contributions come from a branch in your own fork. Any branch that does
 exist in this repo is a maintainer working branch or a dependabot PR,
 not a landing spot for outside work.
 
+**An outside pull request waits until an owner accepts it.** Anyone may open
+one. An owner of the project then reads what it is about and either adds the
+label `accepted` or closes it with a reason. Until the label is there, nobody
+reviews the change, our automated reviewers leave it alone, and CI may not
+start. The label means we will review the change; it does not promise a
+merge. Before a larger change, open an issue first and ask, so you don't
+spend time on something we can't take.
+
 1. Fork the repo (see "Build and run") if you haven't already.
 2. Branch from `master` in your fork.
 3. Make your change, with tests.
