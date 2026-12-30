@@ -1463,7 +1463,9 @@ time"](#optional-embedding-content-at-build-time) to bake content into a
 binary you build yourself.
 
 Contributions go through a normal fork → branch → pull-request flow against
-`master`; there's no direct push. Run the same gates locally first — the
+`master`; there's no direct push. A pull request from outside the project is
+reviewed once an owner has given it the label `accepted`. Run the same gates
+locally first — the
 [pre-commit](https://pre-commit.com/) hooks in
 [CONTRIBUTING.md](CONTRIBUTING.md) enforce them at commit and push time:
 
